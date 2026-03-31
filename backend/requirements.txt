@@ -1,0 +1,11 @@
+# FastAPI: framework web simples para criar API.
+fastapi>=0.135.2
+
+# Uvicorn: servidor ASGI para rodar FastAPI localmente.
+uvicorn[standard]>=0.42.0
+
+# TinyDB: banco de dados simples em arquivo JSON.
+tinydb>=4.8.2
+
+# Validação de dados usada pelo FastAPI
+pydantic>=2.0.0
