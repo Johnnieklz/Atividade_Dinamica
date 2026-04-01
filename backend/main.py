@@ -1,14 +1,8 @@
+# backend/app/main.py
 from fastapi import FastAPI
 from app.routes.tarefa_routes import router as tarefas_router
 
-app = FastAPI(
-    title="Tarefas API",
-    description="API para gerenciamento de tarefas",
-    version="1.0.0"
-)
+app = FastAPI(title="API de Tarefas")
 
-@app.get("/")
-def health_check():
-    return {"message": "Tarefas API funcionando"}
-
+# Incluindo o router das tarefas
 app.include_router(tarefas_router)
